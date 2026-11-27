@@ -1,0 +1,11 @@
+# Configuración inicial del parcial. Copiar a terraform.tfvars.
+region = "us-east-1"
+vpc_cidr = "172.16.0.0/20"
+subnets = {
+  frontera = "172.16.0.0/27"
+  aplicacion = "172.16.0.32/27"
+  gestion = "172.16.0.64/27"
+}
+# En la segunda etapa, asignar la IP pública real del gateway Azure
+# en conexion.auto.tfvars. No reutilizar la IP del despliegue eliminado.
+# azure_gateway_ip = "IP_PUBLICA_AZURE"

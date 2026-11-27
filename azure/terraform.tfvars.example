@@ -1,0 +1,15 @@
+# Configuración inicial del parcial. Copiar a terraform.tfvars.
+location = "northcentralus"
+vnet_cidr = "172.16.16.0/20"
+subnets = {
+  GatewaySubnet = "172.16.16.0/27"
+  procesamiento = "172.16.16.32/27"
+  almacenamiento = "172.16.16.64/27"
+}
+# Sustituir por un nombre globalmente único antes de aplicar.
+postgresql_server_name = "pg-parcial-cambiar-nombre"
+# Proporcionar la contraseña real mediante TF_VAR_database_password.
+# No guardar secretos en este archivo de ejemplo.
+# En la segunda etapa usar conexion.auto.tfvars protegido:
+# aws_tunnel_public_ip = "IP_PUBLICA_TUNEL_1"
+# vpn_shared_key = "CLAVE_REAL_TUNEL_1"
